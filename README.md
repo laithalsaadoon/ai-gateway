@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived and read-only.** It is kept as a reference implementation of an LLM inference gateway on AWS. It is not maintained: dependencies, the pinned agentgateway image, and security advisories receive no updates, and the scheduled scans and automated dependency updates described below no longer run. If you want to deploy it, fork it and update the pins and dependencies first. Issues and pull requests are closed.
+
 # AI Gateway
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/theagenticguy/ai-gateway/badge)](https://scorecard.dev/viewer/?uri=github.com/theagenticguy/ai-gateway)
@@ -245,11 +248,7 @@ The gateway supports six AI coding agents across two API formats. See [docs/src/
 
 ## Contributing
 
-1. Fork the repository.
-2. Create a feature branch from `main`.
-3. Make your changes and ensure all quality gates pass (`mise run ci`).
-4. Open a pull request against `main`.
-5. All CI checks must pass before merge. The pipeline runs quality, SAST, dependency, license, IaC, and container checks. Pushing a `v*` tag triggers the release workflow, which publishes and signs the image.
+This repository is archived and does not accept issues or pull requests. To build on it, fork the repository. [CONTRIBUTING.md](CONTRIBUTING.md) describes the development workflow the project used, and `mise run ci` runs the quality gates locally.
 
 ## License
 
