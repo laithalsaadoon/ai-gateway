@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository is archived. Vulnerability reports are no longer handled, contributions are no longer accepted, and no fixes will be released. The code is provided as-is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The policy below is kept for reference and no longer applies.
+
 # Security Policy
 
 ## Reporting a Vulnerability
