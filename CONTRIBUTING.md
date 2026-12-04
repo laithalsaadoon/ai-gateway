@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is archived. Contributions are no longer accepted or reviewed, and vulnerability reports are no longer handled. The code is provided as-is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The guidelines below are kept for reference, for anyone working in a fork.
+
 # Contributing to AI Gateway
 
 Thank you for your interest in contributing to AI Gateway! This document provides guidelines and instructions for contributing.
